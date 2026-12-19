@@ -18,7 +18,6 @@ public class SuperacornModItems {
 	public static final DeferredItem<Item> STEELINGOT;
 	public static final DeferredItem<Item> INSIGNIFICANTMAGICSTONE;
 	public static final DeferredItem<Item> LEAN;
-	public static final DeferredItem<Item> COCAINE;
 	public static final DeferredItem<Item> WEAKMAGICSTONE;
 	public static final DeferredItem<Item> MAGICSTONE;
 	public static final DeferredItem<Item> RODOFEMBERS;
@@ -27,7 +26,6 @@ public class SuperacornModItems {
 		STEELINGOT = register("steelingot", SteelingotItem::new);
 		INSIGNIFICANTMAGICSTONE = register("insignificantmagicstone", InsignificantmagicstoneItem::new);
 		LEAN = register("lean", LeanItem::new);
-		COCAINE = register("cocaine", CocaineItem::new);
 		WEAKMAGICSTONE = register("weakmagicstone", WeakmagicstoneItem::new);
 		MAGICSTONE = register("magicstone", MagicstoneItem::new);
 		RODOFEMBERS = register("rodofembers", RodofembersItem::new);
