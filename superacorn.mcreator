@@ -64,6 +64,66 @@
         ]
       },
       "path": "~/stupid"
+    },
+    {
+      "name": "Leanrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leanrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/superacorn/recipe/leanrecipe.json"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "Cocaine",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cocaine",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/models/item/cocaine.json",
+          "src/main/resources/assets/superacorn/items/cocaine.json",
+          "src/main/java/net/mcreator/superacorn/item/CocaineItem.java"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "CocaineRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cocaine_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/CocaineRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "Cocainerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cocainerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/superacorn/recipe/cocainerecipe.json"
+        ]
+      },
+      "path": "~/stupid"
     }
   ],
   "variable_elements": [],
@@ -78,7 +138,8 @@
     "en_us": {
       "item.superacorn.steelingot": "Steelingot",
       "item.superacorn.insignificantmagicstone": "Insignificantmagicstone",
-      "item.superacorn.lean": "Lean"
+      "item.superacorn.lean": "Lean",
+      "item.superacorn.cocaine": "Cocaine"
     }
   },
   "metadata": {

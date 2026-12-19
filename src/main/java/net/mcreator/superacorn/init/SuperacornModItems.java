@@ -11,6 +11,7 @@ import net.minecraft.world.item.Item;
 import net.mcreator.superacorn.item.SteelingotItem;
 import net.mcreator.superacorn.item.LeanItem;
 import net.mcreator.superacorn.item.InsignificantmagicstoneItem;
+import net.mcreator.superacorn.item.CocaineItem;
 import net.mcreator.superacorn.SuperacornMod;
 
 import java.util.function.Function;
@@ -20,10 +21,12 @@ public class SuperacornModItems {
 	public static final DeferredItem<Item> STEELINGOT;
 	public static final DeferredItem<Item> INSIGNIFICANTMAGICSTONE;
 	public static final DeferredItem<Item> LEAN;
+	public static final DeferredItem<Item> COCAINE;
 	static {
 		STEELINGOT = register("steelingot", SteelingotItem::new);
 		INSIGNIFICANTMAGICSTONE = register("insignificantmagicstone", InsignificantmagicstoneItem::new);
 		LEAN = register("lean", LeanItem::new);
+		COCAINE = register("cocaine", CocaineItem::new);
 	}
 
 	// Start of user code block custom items
