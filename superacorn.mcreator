@@ -145,7 +145,6 @@
   },
   "metadata": {
     "files": [
-      "src/main/java/net/mcreator/superacorn/init/SuperacornModPotions.java",
       "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
       "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java",
       "src/main/resources/pack.mcmeta",
