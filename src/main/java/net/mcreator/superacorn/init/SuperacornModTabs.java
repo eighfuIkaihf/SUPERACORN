@@ -23,6 +23,8 @@ public class SuperacornModTabs {
 		if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
 			tabData.accept(SuperacornModItems.STEELINGOT.get());
 			tabData.accept(SuperacornModItems.INSIGNIFICANTMAGICSTONE.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
+			tabData.accept(SuperacornModItems.LEAN.get());
 		}
 	}
 }

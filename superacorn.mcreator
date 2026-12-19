@@ -31,39 +31,63 @@
       "path": "~/magic items"
     },
     {
+      "name": "LeanRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lean_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/LeanRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
       "name": "Lean",
-      "type": "potion",
+      "type": "item",
       "compiles": true,
       "locked_code": false,
       "registry_name": "lean",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/assets/superacorn/items/lean.json",
+          "src/main/java/net/mcreator/superacorn/item/LeanItem.java",
+          "src/main/resources/assets/superacorn/models/item/lean.json",
+          "src/main/resources/assets/superacorn/models/item/lean_gui.json"
+        ]
       },
       "path": "~/stupid"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {},
+  "tag_elements": {
+    "ITEMS:minecraft:enchantable/durability": [
+      "~Lean@CUSTOM:Lean"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
     "en_us": {
       "item.superacorn.steelingot": "Steelingot",
       "item.superacorn.insignificantmagicstone": "Insignificantmagicstone",
-      "item.minecraft.potion.effect.lean": "Potion of Lean",
-      "item.minecraft.tipped_arrow.effect.lean": "Arrow of Lean",
-      "item.minecraft.splash_potion.effect.lean": "Splash Potion of Lean",
-      "item.minecraft.lingering_potion.effect.lean": "Lingering Potion of Lean"
+      "item.superacorn.lean": "Lean"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
-      "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/superacorn/SuperacornMod.java",
-      "src/main/java/net/mcreator/superacorn/init/SuperacornModPotions.java"
+      "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java"
     ]
   },
   "foldersRoot": {

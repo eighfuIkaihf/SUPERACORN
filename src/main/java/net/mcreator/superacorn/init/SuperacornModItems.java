@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.minecraft.world.item.Item;
 
 import net.mcreator.superacorn.item.SteelingotItem;
+import net.mcreator.superacorn.item.LeanItem;
 import net.mcreator.superacorn.item.InsignificantmagicstoneItem;
 import net.mcreator.superacorn.SuperacornMod;
 
@@ -18,9 +19,11 @@ public class SuperacornModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(SuperacornMod.MODID);
 	public static final DeferredItem<Item> STEELINGOT;
 	public static final DeferredItem<Item> INSIGNIFICANTMAGICSTONE;
+	public static final DeferredItem<Item> LEAN;
 	static {
 		STEELINGOT = register("steelingot", SteelingotItem::new);
 		INSIGNIFICANTMAGICSTONE = register("insignificantmagicstone", InsignificantmagicstoneItem::new);
+		LEAN = register("lean", LeanItem::new);
 	}
 
 	// Start of user code block custom items
