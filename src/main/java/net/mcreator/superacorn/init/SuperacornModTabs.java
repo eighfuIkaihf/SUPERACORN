@@ -23,6 +23,12 @@ public class SuperacornModTabs {
 		if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
 			tabData.accept(SuperacornModItems.STEELINGOT.get());
 			tabData.accept(SuperacornModItems.INSIGNIFICANTMAGICSTONE.get());
+			tabData.accept(SuperacornModItems.WEAKMAGICSTONE.get());
+			tabData.accept(SuperacornModItems.MAGICSTONE.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+			tabData.accept(SuperacornModItems.RODOFEMBERS.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.COMBAT) {
+			tabData.accept(SuperacornModItems.RODOFEMBERS.get());
 		}
 	}
 }
