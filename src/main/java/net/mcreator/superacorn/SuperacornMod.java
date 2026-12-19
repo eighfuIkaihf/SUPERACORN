@@ -51,7 +51,6 @@ public class SuperacornMod {
 		modEventBus.addListener(this::registerNetworking);
 		SuperacornModItems.REGISTRY.register(modEventBus);
 		SuperacornModTabs.REGISTRY.register(modEventBus);
-		SuperacornModPotions.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

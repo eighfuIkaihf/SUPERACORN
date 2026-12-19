@@ -31,13 +31,97 @@
       "path": "~/magic items/magicalresouces"
     },
     {
+      "name": "LeanRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lean_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/LeanRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
       "name": "Lean",
-      "type": "potion",
+      "type": "item",
       "compiles": true,
       "locked_code": false,
       "registry_name": "lean",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/assets/superacorn/items/lean.json",
+          "src/main/java/net/mcreator/superacorn/item/LeanItem.java",
+          "src/main/resources/assets/superacorn/models/item/lean.json",
+          "src/main/resources/assets/superacorn/models/item/lean_gui.json"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "Leanrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leanrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/superacorn/recipe/leanrecipe.json"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "Cocaine",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cocaine",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/models/item/cocaine.json",
+          "src/main/resources/assets/superacorn/items/cocaine.json",
+          "src/main/java/net/mcreator/superacorn/item/CocaineItem.java"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "CocaineRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cocaine_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/CocaineRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/stupid"
+    },
+    {
+      "name": "Cocainerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cocainerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/superacorn/recipe/cocainerecipe.json"
+        ]
       },
       "path": "~/stupid"
     },
@@ -177,12 +261,15 @@
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
-    "ITEMS:superacorn:rodofembers_repair_items": [
-      "~Rodofembers@CUSTOM:Weakmagicstone"
+    "ITEMS:minecraft:enchantable/durability": [
+      "~Lean@CUSTOM:Lean"
     ],
     "ITEMS:minecraft:pickaxes": [
       "~Staffofinstanttransmission@CUSTOM:Staffofinstanttransmission",
       "~Rodofembers@CUSTOM:Rodofembers"
+    ],
+    "ITEMS:superacorn:rodofembers_repair_items": [
+      "~Rodofembers@CUSTOM:Weakmagicstone"
     ]
   },
   "tab_element_order": {},
@@ -190,10 +277,8 @@
     "en_us": {
       "item.superacorn.steelingot": "Steelingot",
       "item.superacorn.insignificantmagicstone": "Insignificantmagicstone",
-      "item.minecraft.potion.effect.lean": "Potion of Lean",
-      "item.minecraft.tipped_arrow.effect.lean": "Arrow of Lean",
-      "item.minecraft.splash_potion.effect.lean": "Splash Potion of Lean",
-      "item.minecraft.lingering_potion.effect.lean": "Lingering Potion of Lean",
+      "item.superacorn.lean": "Lean",
+      "item.superacorn.cocaine": "Cocaine",
       "item.superacorn.weakmagicstone": "Weakmagicstone",
       "item.superacorn.magicstone": "Magicstone",
       "item.superacorn.rodofembers": "Rodofembers",
