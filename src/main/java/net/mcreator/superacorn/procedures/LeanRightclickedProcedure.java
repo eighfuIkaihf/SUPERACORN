@@ -10,16 +10,20 @@ public class LeanRightclickedProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-			_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 3600, 9));
+			_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, -1, 19));
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-			_entity.addEffect(new MobEffectInstance(MobEffects.STRENGTH, 3600, 9));
+			_entity.addEffect(new MobEffectInstance(MobEffects.STRENGTH, -1, 9));
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-			_entity.addEffect(new MobEffectInstance(MobEffects.INVISIBILITY, 3600, 0));
+			_entity.addEffect(new MobEffectInstance(MobEffects.INVISIBILITY, -1, 0));
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-			_entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 3600, 9));
+			_entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, -1, 9));
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-			_entity.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 3600, 9));
+			_entity.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, -1, 9));
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 			_entity.addEffect(new MobEffectInstance(MobEffects.SATURATION, 20, 69));
+		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+			_entity.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, -1, 9));
+		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+			_entity.addEffect(new MobEffectInstance(MobEffects.HASTE, -1, 9));
 	}
 }
