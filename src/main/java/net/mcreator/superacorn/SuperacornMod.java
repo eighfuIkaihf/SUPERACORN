@@ -20,8 +20,8 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
-import net.mcreator.superacorn.init.SuperacornModPotions;
 import net.mcreator.superacorn.init.SuperacornModTabs;
+import net.mcreator.superacorn.init.SuperacornModPotions;
 import net.mcreator.superacorn.init.SuperacornModItems;
 
 import javax.annotation.Nullable;
@@ -50,9 +50,9 @@ public class SuperacornMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
-		SuperacornModPotions.REGISTRY.register(modEventBus);
 		SuperacornModItems.REGISTRY.register(modEventBus);
 		SuperacornModTabs.REGISTRY.register(modEventBus);
+		SuperacornModPotions.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}
