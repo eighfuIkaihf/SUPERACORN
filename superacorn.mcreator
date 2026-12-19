@@ -12,7 +12,8 @@
           "src/main/java/net/mcreator/superacorn/item/SteelingotItem.java",
           "src/main/resources/assets/superacorn/items/steelingot.json"
         ]
-      }
+      },
+      "path": "~/industry items"
     },
     {
       "name": "Insignificantmagicstone",
@@ -26,7 +27,8 @@
           "src/main/resources/assets/superacorn/models/item/insignificantmagicstone.json",
           "src/main/java/net/mcreator/superacorn/item/InsignificantmagicstoneItem.java"
         ]
-      }
+      },
+      "path": "~/magic items"
     },
     {
       "name": "Lean",
@@ -36,7 +38,8 @@
       "registry_name": "lean",
       "metadata": {
         "files": []
-      }
+      },
+      "path": "~/stupid"
     }
   ],
   "variable_elements": [],
@@ -65,7 +68,20 @@
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "magic items",
+        "children": []
+      },
+      {
+        "name": "industry items",
+        "children": []
+      },
+      {
+        "name": "stupid",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "superacorn",
