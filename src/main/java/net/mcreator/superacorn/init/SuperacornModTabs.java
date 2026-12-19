@@ -27,6 +27,7 @@ public class SuperacornModTabs {
 			tabData.accept(SuperacornModItems.MAGICSTONE.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
 			tabData.accept(SuperacornModItems.RODOFEMBERS.get());
+			tabData.accept(SuperacornModItems.RODOFINSTANTTRANSMISSION.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.COMBAT) {
 			tabData.accept(SuperacornModItems.RODOFEMBERS.get());
 		}

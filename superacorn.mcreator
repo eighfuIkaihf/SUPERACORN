@@ -138,6 +138,48 @@
         ]
       },
       "path": "~/magic items/magical tools"
+    },
+    {
+      "name": "RodofinstanttransmissionRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rodofinstanttransmission_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/RodofinstanttransmissionRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/magic items/magical tools"
+    },
+    {
+      "name": "Rodofinstanttransmission",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rodofinstanttransmission",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/models/item/rodofinstanttransmission.json",
+          "src/main/java/net/mcreator/superacorn/item/RodofinstanttransmissionItem.java",
+          "src/main/resources/assets/superacorn/items/rodofinstanttransmission.json"
+        ]
+      },
+      "path": "~/magic items/magical tools"
     }
   ],
   "variable_elements": [],
@@ -147,6 +189,7 @@
       "~Rodofembers@CUSTOM:Weakmagicstone"
     ],
     "ITEMS:minecraft:pickaxes": [
+      "~Rodofinstanttransmission@CUSTOM:Rodofinstanttransmission",
       "~Rodofembers@CUSTOM:Rodofembers"
     ]
   },
@@ -161,7 +204,8 @@
       "item.minecraft.lingering_potion.effect.lean": "Lingering Potion of Lean",
       "item.superacorn.weakmagicstone": "Weakmagicstone",
       "item.superacorn.magicstone": "Magicstone",
-      "item.superacorn.rodofembers": "Rodofembers"
+      "item.superacorn.rodofembers": "Rodofembers",
+      "item.superacorn.rodofinstanttransmission": "Rodofinstanttransmission"
     }
   },
   "metadata": {
