@@ -1,14 +1,48 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Steelingot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steelingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/models/item/steelingot.json",
+          "src/main/java/net/mcreator/superacorn/item/SteelingotItem.java",
+          "src/main/resources/assets/superacorn/items/steelingot.json"
+        ]
+      }
+    },
+    {
+      "name": "Insignificantmagicstone",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "insignificantmagicstone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/items/insignificantmagicstone.json",
+          "src/main/resources/assets/superacorn/models/item/insignificantmagicstone.json",
+          "src/main/java/net/mcreator/superacorn/item/InsignificantmagicstoneItem.java"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "item.superacorn.steelingot": "Steelingot",
+      "item.superacorn.insignificantmagicstone": "Insignificantmagicstone"
+    }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
+      "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/superacorn/SuperacornMod.java"
