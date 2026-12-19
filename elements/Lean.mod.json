@@ -1,0 +1,60 @@
+{
+  "_fv": 89,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Lean",
+    "splashName": "Splash Potion of Lean",
+    "lingeringName": "Lingering Potion of Lean",
+    "arrowName": "Arrow of Lean",
+    "effects": [
+      {
+        "effect": "SPEED",
+        "duration": 3600,
+        "infinite": true,
+        "amplifier": 10,
+        "ambient": false,
+        "showParticles": false
+      },
+      {
+        "effect": "STRENGTH",
+        "duration": 3600,
+        "infinite": false,
+        "amplifier": 10,
+        "ambient": false,
+        "showParticles": true
+      },
+      {
+        "effect": "NAUSEA",
+        "duration": 3600,
+        "infinite": false,
+        "amplifier": 1,
+        "ambient": false,
+        "showParticles": true
+      },
+      {
+        "effect": "SATURATION",
+        "duration": 3600,
+        "infinite": false,
+        "amplifier": 50,
+        "ambient": false,
+        "showParticles": true
+      },
+      {
+        "effect": "HASTE",
+        "duration": 3600,
+        "infinite": true,
+        "amplifier": 5,
+        "ambient": false,
+        "showParticles": true
+      },
+      {
+        "effect": "NIGHT_VISION",
+        "duration": 3600,
+        "infinite": true,
+        "amplifier": 10,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}
