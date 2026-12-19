@@ -81,13 +81,13 @@
     {
       "name": "Cocaine",
       "type": "item",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "cocaine",
       "metadata": {
         "files": [
-          "src/main/resources/assets/superacorn/models/item/cocaine.json",
           "src/main/resources/assets/superacorn/items/cocaine.json",
+          "src/main/resources/assets/superacorn/models/item/cocaine.json",
           "src/main/java/net/mcreator/superacorn/item/CocaineItem.java"
         ]
       },
@@ -261,15 +261,12 @@
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
-    "ITEMS:minecraft:enchantable/durability": [
-      "~Lean@CUSTOM:Lean"
+    "ITEMS:superacorn:rodofembers_repair_items": [
+      "~Rodofembers@CUSTOM:Weakmagicstone"
     ],
     "ITEMS:minecraft:pickaxes": [
       "~Staffofinstanttransmission@CUSTOM:Staffofinstanttransmission",
       "~Rodofembers@CUSTOM:Rodofembers"
-    ],
-    "ITEMS:superacorn:rodofembers_repair_items": [
-      "~Rodofembers@CUSTOM:Weakmagicstone"
     ]
   },
   "tab_element_order": {},
@@ -287,7 +284,6 @@
   },
   "metadata": {
     "files": [
-      "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
       "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",

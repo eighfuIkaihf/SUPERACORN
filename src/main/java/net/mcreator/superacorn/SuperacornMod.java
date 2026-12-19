@@ -21,7 +21,6 @@ import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
 import net.mcreator.superacorn.init.SuperacornModTabs;
-import net.mcreator.superacorn.init.SuperacornModItems;
 
 import javax.annotation.Nullable;
 
@@ -51,7 +50,6 @@ public class SuperacornMod {
 		modEventBus.addListener(this::registerNetworking);
 		SuperacornModItems.REGISTRY.register(modEventBus);
 		SuperacornModTabs.REGISTRY.register(modEventBus);
-		SuperacornModPotions.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

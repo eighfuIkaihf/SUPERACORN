@@ -25,8 +25,6 @@ public class SuperacornModTabs {
 			tabData.accept(SuperacornModItems.INSIGNIFICANTMAGICSTONE.get());
 			tabData.accept(SuperacornModItems.WEAKMAGICSTONE.get());
 			tabData.accept(SuperacornModItems.MAGICSTONE.get());
-		} else if (tabData.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
-			tabData.accept(SuperacornModItems.LEAN.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
 			tabData.accept(SuperacornModItems.RODOFEMBERS.get());
 			tabData.accept(SuperacornModItems.STAFFOFINSTANTTRANSMISSION.get());

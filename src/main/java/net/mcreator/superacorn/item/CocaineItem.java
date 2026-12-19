@@ -14,8 +14,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.core.component.DataComponents;
 
-import net.mcreator.superacorn.init.SuperacornModItems;
-
 @EventBusSubscriber
 public class CocaineItem extends Item {
 	public CocaineItem(Item.Properties properties) {
