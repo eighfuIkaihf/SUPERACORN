@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "superacorn:rodofembers"
+    "superacorn:rodofembers",
+    "superacorn:staffofinstanttransmission"
   ]
 }

@@ -21,6 +21,7 @@ public class SuperacornModItems {
 	public static final DeferredItem<Item> WEAKMAGICSTONE;
 	public static final DeferredItem<Item> MAGICSTONE;
 	public static final DeferredItem<Item> RODOFEMBERS;
+	public static final DeferredItem<Item> STAFFOFINSTANTTRANSMISSION;
 	static {
 		STEELINGOT = register("steelingot", SteelingotItem::new);
 		INSIGNIFICANTMAGICSTONE = register("insignificantmagicstone", InsignificantmagicstoneItem::new);
@@ -28,6 +29,7 @@ public class SuperacornModItems {
 		WEAKMAGICSTONE = register("weakmagicstone", WeakmagicstoneItem::new);
 		MAGICSTONE = register("magicstone", MagicstoneItem::new);
 		RODOFEMBERS = register("rodofembers", RodofembersItem::new);
+		STAFFOFINSTANTTRANSMISSION = register("staffofinstanttransmission", StaffofinstanttransmissionItem::new);
 	}
 
 	// Start of user code block custom items

@@ -138,6 +138,40 @@
         ]
       },
       "path": "~/magic items/magical tools"
+    },
+    {
+      "name": "StaffofinstanttransmissionRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "staffofinstanttransmission_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/StaffofinstanttransmissionRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/magic items/magical tools"
+    },
+    {
+      "name": "Staffofinstanttransmission",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "staffofinstanttransmission",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/superacorn/item/StaffofinstanttransmissionItem.java",
+          "src/main/resources/assets/superacorn/items/staffofinstanttransmission.json",
+          "src/main/resources/assets/superacorn/models/item/staffofinstanttransmission.json"
+        ]
+      },
+      "path": "~/magic items/magical tools"
     }
   ],
   "variable_elements": [],
@@ -147,6 +181,7 @@
       "~Rodofembers@CUSTOM:Weakmagicstone"
     ],
     "ITEMS:minecraft:pickaxes": [
+      "~Staffofinstanttransmission@CUSTOM:Staffofinstanttransmission",
       "~Rodofembers@CUSTOM:Rodofembers"
     ]
   },
@@ -161,16 +196,17 @@
       "item.minecraft.lingering_potion.effect.lean": "Lingering Potion of Lean",
       "item.superacorn.weakmagicstone": "Weakmagicstone",
       "item.superacorn.magicstone": "Magicstone",
-      "item.superacorn.rodofembers": "Rodofembers"
+      "item.superacorn.rodofembers": "Rodofembers",
+      "item.superacorn.staffofinstanttransmission": "Staffofinstanttransmission"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
+      "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/java/net/mcreator/superacorn/SuperacornMod.java",
-      "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java"
+      "src/main/java/net/mcreator/superacorn/SuperacornMod.java"
     ]
   },
   "foldersRoot": {
