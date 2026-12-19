@@ -8,42 +8,42 @@
     "arrowName": "Arrow of Lean",
     "effects": [
       {
+        "effect": "RESISTANCE",
+        "duration": 3600,
+        "infinite": true,
+        "amplifier": 10,
+        "ambient": false,
+        "showParticles": true
+      },
+      {
         "effect": "SPEED",
         "duration": 3600,
         "infinite": true,
         "amplifier": 10,
         "ambient": false,
-        "showParticles": false
+        "showParticles": true
       },
       {
         "effect": "STRENGTH",
         "duration": 3600,
-        "infinite": false,
+        "infinite": true,
         "amplifier": 10,
         "ambient": false,
         "showParticles": true
       },
       {
-        "effect": "NAUSEA",
-        "duration": 3600,
-        "infinite": false,
-        "amplifier": 1,
-        "ambient": false,
-        "showParticles": true
-      },
-      {
         "effect": "SATURATION",
-        "duration": 3600,
+        "duration": 10,
         "infinite": false,
-        "amplifier": 50,
+        "amplifier": 99,
         "ambient": false,
         "showParticles": true
       },
       {
-        "effect": "HASTE",
+        "effect": "REGENERATION",
         "duration": 3600,
-        "infinite": true,
-        "amplifier": 5,
+        "infinite": false,
+        "amplifier": 10,
         "ambient": false,
         "showParticles": true
       },

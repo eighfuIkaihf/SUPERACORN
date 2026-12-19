@@ -16,6 +16,6 @@ import net.mcreator.superacorn.SuperacornMod;
 public class SuperacornModPotions {
 	public static final DeferredRegister<Potion> REGISTRY = DeferredRegister.create(Registries.POTION, SuperacornMod.MODID);
 	public static final DeferredHolder<Potion, Potion> LEAN = REGISTRY.register("lean",
-			() -> new Potion("lean", new MobEffectInstance(MobEffects.SPEED, -1, 10, false, false), new MobEffectInstance(MobEffects.STRENGTH, 3600, 10, false, true), new MobEffectInstance(MobEffects.NAUSEA, 3600, 1, false, true),
-					new MobEffectInstance(MobEffects.SATURATION, 3600, 50, false, true), new MobEffectInstance(MobEffects.HASTE, -1, 5, false, true), new MobEffectInstance(MobEffects.NIGHT_VISION, -1, 10, false, true)));
+			() -> new Potion("lean", new MobEffectInstance(MobEffects.RESISTANCE, -1, 10, false, true), new MobEffectInstance(MobEffects.SPEED, -1, 10, false, true), new MobEffectInstance(MobEffects.STRENGTH, -1, 10, false, true),
+					new MobEffectInstance(MobEffects.SATURATION, 10, 99, false, true), new MobEffectInstance(MobEffects.REGENERATION, 3600, 10, false, true), new MobEffectInstance(MobEffects.NIGHT_VISION, -1, 10, false, true)));
 }
