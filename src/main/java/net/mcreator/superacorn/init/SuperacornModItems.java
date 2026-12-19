@@ -8,7 +8,11 @@ import net.neoforged.neoforge.registries.DeferredItem;
 
 import net.minecraft.world.item.Item;
 
-import net.mcreator.superacorn.item.*;
+import net.mcreator.superacorn.item.WeakmagicstoneItem;
+import net.mcreator.superacorn.item.SteelingotItem;
+import net.mcreator.superacorn.item.RodofembersItem;
+import net.mcreator.superacorn.item.MagicstoneItem;
+import net.mcreator.superacorn.item.InsignificantmagicstoneItem;
 import net.mcreator.superacorn.SuperacornMod;
 
 import java.util.function.Function;
@@ -17,14 +21,12 @@ public class SuperacornModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(SuperacornMod.MODID);
 	public static final DeferredItem<Item> STEELINGOT;
 	public static final DeferredItem<Item> INSIGNIFICANTMAGICSTONE;
-	public static final DeferredItem<Item> LEAN;
 	public static final DeferredItem<Item> WEAKMAGICSTONE;
 	public static final DeferredItem<Item> MAGICSTONE;
 	public static final DeferredItem<Item> RODOFEMBERS;
 	static {
 		STEELINGOT = register("steelingot", SteelingotItem::new);
 		INSIGNIFICANTMAGICSTONE = register("insignificantmagicstone", InsignificantmagicstoneItem::new);
-		LEAN = register("lean", LeanItem::new);
 		WEAKMAGICSTONE = register("weakmagicstone", WeakmagicstoneItem::new);
 		MAGICSTONE = register("magicstone", MagicstoneItem::new);
 		RODOFEMBERS = register("rodofembers", RodofembersItem::new);
