@@ -1,6 +1,6 @@
 {
   "_fv": 89,
-  "_type": "potion",
+  "_type": "item",
   "definition": {
     "renderType": 0,
     "texture": "lean",

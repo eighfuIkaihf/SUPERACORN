@@ -21,7 +21,6 @@ import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
 import net.mcreator.superacorn.init.SuperacornModTabs;
-import net.mcreator.superacorn.init.SuperacornModPotions;
 import net.mcreator.superacorn.init.SuperacornModItems;
 
 import javax.annotation.Nullable;
