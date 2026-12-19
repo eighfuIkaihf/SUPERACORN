@@ -79,21 +79,6 @@
       "path": "~/stupid"
     },
     {
-      "name": "Cocaine",
-      "type": "item",
-      "compiles": false,
-      "locked_code": false,
-      "registry_name": "cocaine",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/superacorn/items/cocaine.json",
-          "src/main/resources/assets/superacorn/models/item/cocaine.json",
-          "src/main/java/net/mcreator/superacorn/item/CocaineItem.java"
-        ]
-      },
-      "path": "~/stupid"
-    },
-    {
       "name": "CocaineRightclicked",
       "type": "procedure",
       "compiles": true,
@@ -275,7 +260,6 @@
       "item.superacorn.steelingot": "Steelingot",
       "item.superacorn.insignificantmagicstone": "Insignificantmagicstone",
       "item.superacorn.lean": "Lean",
-      "item.superacorn.cocaine": "Cocaine",
       "item.superacorn.weakmagicstone": "Weakmagicstone",
       "item.superacorn.magicstone": "Magicstone",
       "item.superacorn.rodofembers": "Rodofembers",
