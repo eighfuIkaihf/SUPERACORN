@@ -84,6 +84,10 @@
             "type": "entity"
           },
           {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -120,11 +124,28 @@
         ]
       },
       "path": "~/magic items/magical tools"
+    },
+    {
+      "name": "Rodofember",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rodofember",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/superacorn/recipe/rodofember.json",
+          "src/main/resources/data/superacorn/advancement/recipes/rodofember.json"
+        ]
+      },
+      "path": "~/magic items/magical tools"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
+    "ITEMS:superacorn:rodofembers_repair_items": [
+      "~Rodofembers@CUSTOM:Weakmagicstone"
+    ],
     "ITEMS:minecraft:pickaxes": [
       "~Rodofembers@CUSTOM:Rodofembers"
     ]
@@ -145,6 +166,7 @@
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/superacorn/init/SuperacornModPotions.java",
       "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
       "src/main/java/net/mcreator/superacorn/init/SuperacornModTabs.java",
       "src/main/resources/pack.mcmeta",

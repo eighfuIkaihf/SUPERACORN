@@ -22,11 +22,13 @@
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 4.0,
-    "usageCount": 100,
+    "usageCount": 750,
     "glowCondition": {
       "fixedValue": false
     },
-    "repairItems": [],
+    "repairItems": [
+      "CUSTOM:Weakmagicstone"
+    ],
     "immuneToFire": true,
     "blockDropsTier": "WOOD",
     "blocksAffected": [],
