@@ -41,7 +41,6 @@
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/superacorn/init/SuperacornModPotions.java",
-      "src/main/java/net/mcreator/superacorn/init/SuperacornModItems.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/superacorn/SuperacornMod.java"
