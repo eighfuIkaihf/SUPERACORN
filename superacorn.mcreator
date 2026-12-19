@@ -28,7 +28,7 @@
           "src/main/java/net/mcreator/superacorn/item/InsignificantmagicstoneItem.java"
         ]
       },
-      "path": "~/magic items"
+      "path": "~/magic items/magicalresouces"
     },
     {
       "name": "LeanRightclicked",
@@ -124,6 +124,86 @@
         ]
       },
       "path": "~/stupid"
+    },
+    {
+      "name": "Weakmagicstone",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weakmagicstone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/models/item/weakmagicstone.json",
+          "src/main/java/net/mcreator/superacorn/item/WeakmagicstoneItem.java",
+          "src/main/resources/assets/superacorn/items/weakmagicstone.json"
+        ]
+      },
+      "path": "~/magic items/magicalresouces"
+    },
+    {
+      "name": "Magicstone",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicstone",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/superacorn/item/MagicstoneItem.java",
+          "src/main/resources/assets/superacorn/models/item/magicstone.json",
+          "src/main/resources/assets/superacorn/items/magicstone.json"
+        ]
+      },
+      "path": "~/magic items/magicalresouces"
+    },
+    {
+      "name": "RodofembersRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rodofembers_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/superacorn/procedures/RodofembersRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/magic items/magical tools"
+    },
+    {
+      "name": "Rodofembers",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rodofembers",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/superacorn/models/item/rodofembers.json",
+          "src/main/resources/assets/superacorn/items/rodofembers.json",
+          "src/main/java/net/mcreator/superacorn/item/RodofembersItem.java"
+        ]
+      },
+      "path": "~/magic items/magical tools"
     }
   ],
   "variable_elements": [],
@@ -131,6 +211,9 @@
   "tag_elements": {
     "ITEMS:minecraft:enchantable/durability": [
       "~Lean@CUSTOM:Lean"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~Rodofembers@CUSTOM:Rodofembers"
     ]
   },
   "tab_element_order": {},
@@ -139,7 +222,10 @@
       "item.superacorn.steelingot": "Steelingot",
       "item.superacorn.insignificantmagicstone": "Insignificantmagicstone",
       "item.superacorn.lean": "Lean",
-      "item.superacorn.cocaine": "Cocaine"
+      "item.superacorn.cocaine": "Cocaine",
+      "item.superacorn.weakmagicstone": "Weakmagicstone",
+      "item.superacorn.magicstone": "Magicstone",
+      "item.superacorn.rodofembers": "Rodofembers"
     }
   },
   "metadata": {
@@ -156,7 +242,16 @@
     "children": [
       {
         "name": "magic items",
-        "children": []
+        "children": [
+          {
+            "name": "magicalresouces",
+            "children": []
+          },
+          {
+            "name": "magical tools",
+            "children": []
+          }
+        ]
       },
       {
         "name": "industry items",
